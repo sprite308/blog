@@ -56,5 +56,3 @@ export default {
 - 在 `src/styles.css` 調整版面、顏色與字體。
 
 目前照片使用 Unsplash 範例圖片；正式發布前請換成自己的照片，並確認圖片的使用授權。
-
-- 測試
