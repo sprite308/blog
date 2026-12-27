@@ -13,9 +13,9 @@ function HomePage() {
             每天進步一點點，就很棒了
           </p>
           <h1>
-            嗨，我是栩安。
+            你好，我是栩安。
             <br />
-            <span>正在把好奇心，寫成程式。</span>
+            <span> 記錄每個成長的碎片</span>
           </h1>
           <p className="hero-description">
             這裡是我的學習角落，收藏每一次程式練習的小小發現，

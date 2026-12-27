@@ -38,7 +38,7 @@ function SiteLayout() {
           <NavLink className="footer-wordmark" to="/">
             栩安的練習簿<span>.</span>
           </NavLink>
-          <p>用好奇心寫程式，用紀錄看見成長。</p>
+          <p>記錄成長</p>
           <a className="back-to-top" href="#top">
             回到最上方 ↑
           </a>

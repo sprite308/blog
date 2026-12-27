@@ -6,11 +6,11 @@ function ProfilePhoto() {
       <div className="photo-frame">
         <img
           className="profile-photo"
-          src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=960&q=85"
+          src=""
           alt="個人形象照範例"
         />
         <div className="photo-caption">
-          <span>你好，很高興認識你！</span>
+          <span> 0.0！</span>
           <span aria-hidden="true">✳</span>
         </div>
       </div>
