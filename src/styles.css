@@ -702,6 +702,10 @@ p {
 }
 
 .back-to-top {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
   transition: color 160ms ease;
 }
 

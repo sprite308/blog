@@ -14,17 +14,10 @@ function ProfilePhoto() {
           <span aria-hidden="true">✳</span>
         </div>
       </div>
-      <div className="floating-note">
-        <span className="floating-note-icon" aria-hidden="true">
-          ✦
-        </span>
-        <span>
-          <strong>Keep learning</strong>
-          <small>and stay curious.</small>
-        </span>
-      </div>
+      
+      
       <span className="decorative-star" aria-hidden="true">
-        ✳
+        
       </span>
     </div>
   );

@@ -39,9 +39,13 @@ function SiteLayout() {
             栩安的練習簿<span>.</span>
           </NavLink>
           <p>記錄成長</p>
-          <a className="back-to-top" href="#top">
-            回到最上方 ↑
-          </a>
+          <button
+            type="button"
+            className="back-to-top"
+            onClick={() => window.scrollTo({ top: 0, behavior: "smooth"})}
+          >
+            回到最上方
+          </button>
         </div>
       </footer>
     </div>

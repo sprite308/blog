@@ -31,7 +31,7 @@ function HomePage() {
           </div>
           <div className="hero-note">
             <span className="note-line" />
-            <span>目前正在練習迴圈、vector 與 APCS</span>
+            <span>目前正在練習C++基本語法 與 APCS</span>
           </div>
         </div>
         <ProfilePhoto />
